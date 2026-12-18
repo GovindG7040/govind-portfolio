@@ -431,6 +431,7 @@
                   <span>Django</span>
                   <span>NumPy</span>
                   <span>pandas</span>
+                  <span>JWT Auth</span>
                 </div>
               </div>
 
@@ -466,9 +467,103 @@
                 machine learning applications.
               </h2>
             </div>
-
-            <!-- Project 1: RAG Assistant -->
+            <!-- Project 1: PDF Intelligence & Collaboration System -->
             <article class="project-card featured reveal">
+              <div class="project-visual project-visual--rag">
+                <div class="mock-window">
+                  <div class="window-bar">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                  </div>
+                  <div class="rag-ui">
+                    <div class="rag-panel">
+                      <div class="rag-sidebar">
+                        <div class="rag-history-label">My PDFs</div>
+                        <div class="rag-history-item active">
+                          Research Paper.pdf
+                        </div>
+                        <div class="rag-history-item">Meeting Notes.pdf</div>
+                        <div class="rag-history-item">Project Report.pdf</div>
+                      </div>
+                      <div class="rag-main">
+                        <div class="rag-message user">
+                          Summarize the key findings of this document.
+                        </div>
+                        <div class="rag-message bot">
+                          The document covers the main findings and results...
+                          <div class="rag-sources">
+                            <span>Page 4</span>
+                            <span>Page 7</span>
+                          </div>
+                        </div>
+                        <div class="rag-input-bar">
+                          <div class="rag-input-placeholder">
+                            Ask about this PDF...
+                          </div>
+                          <div class="rag-send-btn">→</div>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <div class="project-content">
+                <div class="project-label">Project 01</div>
+                <h3>PDF Intelligence &amp; Collaboration System</h3>
+                <p>
+                  <strong>Purpose:</strong> A full-stack AI platform where users
+                  upload PDFs, get automatic AI summaries, and chat with their
+                  documents. Documents can be shared through a public link so
+                  guests can view and comment without logging in.
+                </p>
+                <p>
+                  <strong>Approach:</strong> Built a React frontend and a
+                  FastAPI backend, deployed on Render. RAG with ChromaDB and
+                  Gemini embeddings handles long PDFs through chunking, with
+                  conversation history for follow-up questions and page
+                  references in answers. Access is secured with JWT
+                  authentication, bcrypt password hashing, and owner-based
+                  access control.
+                </p>
+                <div class="tech-stack">
+                  <span>Python</span>
+                  <span>FastAPI</span>
+                  <span>React</span>
+                  <span>Vite</span>
+                  <span>ChromaDB</span>
+                  <span>Gemini API</span>
+                  <span>SQLite</span>
+                  <span>JWT</span>
+                </div>
+                <p>
+                  <strong>Key features:</strong> AI-generated summaries, RAG
+                  chat with source references, secure public sharing, guest
+                  comments, and a searchable document dashboard.
+                </p>
+                <div class="project-actions">
+                  <a
+                    href="https://pdf-intelligence-collaboration-frontend.onrender.com"
+                    target="_blank"
+                    rel="noreferrer"
+                    class="btn btn-primary"
+                    id="pdf-live-btn"
+                    >Live Demo</a
+                  >
+                  <a
+                    href="https://github.com/GovindG7040/pdf-intelligence-collaboration-system"
+                    target="_blank"
+                    rel="noreferrer"
+                    class="btn btn-secondary"
+                    id="pdf-github-btn"
+                    >GitHub</a
+                  >
+                </div>
+              </div>
+            </article>
+            <!-- Project 2: RAG Assistant -->
+            <article class="project-card reveal">
               <div class="project-visual project-visual--rag">
                 <div class="mock-window">
                   <div class="window-bar">
@@ -510,7 +605,7 @@
               </div>
 
               <div class="project-content">
-                <div class="project-label">Project 01</div>
+                <div class="project-label">Project 02</div>
                 <h3>Hybrid Conversational RAG Assistant</h3>
                 <p>
                   <strong>Purpose:</strong> A conversational AI research
@@ -556,7 +651,7 @@
               </div>
             </article>
 
-            <!-- Project 2: Cricket Shot Detection -->
+            <!-- Project 3: Cricket Shot Detection -->
             <article class="project-card reveal">
               <div class="project-visual project-visual--cricket">
                 <div class="cricket-ui">
@@ -602,7 +697,7 @@
               </div>
 
               <div class="project-content">
-                <div class="project-label">Project 02</div>
+                <div class="project-label">Project 03</div>
                 <h3>
                   Advancements in Cricket Shot Detection: Integrating Human Pose
                   Estimation and Deep Learning
